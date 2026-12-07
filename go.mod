@@ -1,6 +1,6 @@
 module github.com/square/spiffe-aws-assume-role
 
-go 1.26.10
+go 1.26.11
 
 require (
 	github.com/DataDog/datadog-go v4.8.3+incompatible
